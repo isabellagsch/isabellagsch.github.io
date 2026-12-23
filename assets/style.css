@@ -30,3 +30,6 @@ body{font-size:16px}a,a:hover,a:focus-visible,.abstract-toggle,.abstract-toggle:
 
 /* Slightly smaller name on the homepage */
 .intro h1{font-size:34px}@media(max-width:900px){.intro h1{font-size:30px}}@media(max-width:680px){.intro h1{font-size:28px}}
+
+/* Desktop: slightly larger portrait */
+@media(min-width:1180px){.home{grid-template-columns:400px minmax(0,1fr);gap:64px}}
